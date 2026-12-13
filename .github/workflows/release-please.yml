@@ -15,24 +15,24 @@ jobs:
   release-please:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/create-github-app-token@v3
+      - uses: actions/create-github-app-token@v3.0.0
         id: app-token
         with:
           client-id: ${{ vars.CLIENT_ID }}
           private-key: ${{ secrets.PRIVATE_KEY }}
-      - uses: googleapis/release-please-action@v4.4.0
+      - uses: googleapis/release-please-action@v4.0.0
         id: release
         with:
           release-type: node
           token: ${{ steps.app-token.outputs.token }}
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6.0.0
         if: ${{ steps.release.outputs.release_created }}
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v6.0.0
         with:
           node-version: 26
         if: ${{ steps.release.outputs.release_created }}
       - name: Configure AWS credentials via OIDC
-        uses: aws-actions/configure-aws-credentials@v6
+        uses: aws-actions/configure-aws-credentials@v6.0.0
         with:
           role-to-assume: arn:aws:iam::857739166276:role/GitHubCodeArtifactRole
           aws-region: eu-central-1
