@@ -27,11 +27,10 @@ updates:
       aws-sdk:
         patterns:
           - '@aws-sdk/*'
-      jest:
+      vitest:
         patterns:
-          - 'jest'
-          - 'ts-jest'
-          - '@types/jest'
+          - 'vitest'
+          - '@vitest/*'
     ignore:
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']

@@ -1,3 +1,4 @@
+import { test } from 'vitest';
 import * as cdk from 'aws-cdk-lib/core';
 import { Match, Template } from 'aws-cdk-lib/assertions';
 import * as ExampleProject from '../lib/example-project-stack';

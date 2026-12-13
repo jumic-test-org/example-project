@@ -24,7 +24,7 @@ example-project/
 ├── tsconfig.json           # TypeScript compiler configuration
 ├── eslint.config.ts        # ESLint flat config
 ├── .prettierrc             # Prettier formatting config
-├── jest.config.js          # Jest test configuration
+├── vitest.config.mts       # Vitest test configuration
 └── package.json            # Dependencies and npm scripts
 ```
 
