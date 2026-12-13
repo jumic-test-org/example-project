@@ -15,7 +15,7 @@ workflows:
         - 'aws-actions/configure-aws-credentials@v6.0.0'
         - 'googleapis/release-please-action@v4.0.0'
     '.github/workflows/semantic-pr.yml':
-        - 'amannn/action-semantic-pull-request@v5.0.0'
+        - 'amannn/action-semantic-pull-request@v6.1.4'
 dependencies:
     'actions/checkout@v6.0.0':
         ref: 'v6.0.0'
@@ -32,9 +32,9 @@ dependencies:
         commit: 'sha1-2028fbc5c25fe9cf00d9f06a71cc4710d4507903'
         owner_id: 44036562
         repo_id: 189476904
-    'amannn/action-semantic-pull-request@v5.0.0':
-        ref: 'v5.0.0'
-        commit: 'sha1-5369185dc9812f174fa58b03b13b79920b68f8e1'
+    'amannn/action-semantic-pull-request@v6.1.4':
+        ref: 'v6.1.4'
+        commit: 'sha1-66e72920af32222769c386d81f89656ebcb6d6d5'
         owner_id: 4038316
         repo_id: 220418983
     'aws-actions/configure-aws-credentials@v6.0.0':
