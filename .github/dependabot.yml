@@ -12,7 +12,7 @@ updates:
     ignore:
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
-        versions: ['>=25.0.0']
+        versions: ['>=27.0.0']
       - dependency-name: 'typescript'
         update-types: ['version-update:semver-major']
         versions: ['>=6.1.0']
