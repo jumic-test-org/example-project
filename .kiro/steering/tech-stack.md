@@ -29,8 +29,7 @@
 | Tool                     | Version | Purpose                                           |
 | ------------------------ | ------- | ------------------------------------------------- |
 | `typescript`             | ~5.9.3  | Type checking and compilation                     |
-| `jest`                   | ^30     | Unit testing framework                            |
-| `ts-jest`                | ^29     | TypeScript transform for Jest                     |
+| `vitest`                 | ^5.1.2  | Unit testing framework                            |
 | `eslint`                 | ^10.5.0 | Static code analysis                              |
 | `typescript-eslint`      | ^8.61.1 | TypeScript-specific ESLint rules                  |
 | `prettier`               | ^3.8.4  | Code formatting                                   |

@@ -19,7 +19,7 @@
     "experimentalDecorators": true,
     "strictPropertyInitialization": false,
     "skipLibCheck": true,
-    "types": ["node", "jest"],
+    "types": ["node"],
     "outDir": "dist"
   },
   "include": ["lib/**/*.ts", "bin/**/*.ts", "test/**/*.ts"],

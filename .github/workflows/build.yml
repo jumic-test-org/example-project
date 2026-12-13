@@ -39,6 +39,10 @@ jobs:
       - name: TypeScript check
         run: npm run typecheck
 
-      # 7️⃣ Run cdk-nag check
+      # 7️⃣ Run unit tests
+      - name: Unit tests
+        run: npm test
+
+      # 8️⃣ Run cdk-nag check
       - name: cdk-nag check
         run: npm run cdk-nag

@@ -8,7 +8,14 @@ export default [
   ...tseslint.configs.recommendedTypeChecked,
 
   {
-    ignores: ['*.config.js', '*.config.ts', 'cdk.out/**', 'node_modules/**', 'dist/**'],
+    ignores: [
+      '*.config.js',
+      '*.config.ts',
+      '*.config.mts',
+      'cdk.out/**',
+      'node_modules/**',
+      'dist/**',
+    ],
   },
 
   {
