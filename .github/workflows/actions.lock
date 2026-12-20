@@ -13,7 +13,7 @@ workflows:
         - 'actions/create-github-app-token@v3.4.0'
         - 'actions/setup-node@v7.2.0'
         - 'aws-actions/configure-aws-credentials@v6.3.3'
-        - 'googleapis/release-please-action@v5.0.2'
+        - 'googleapis/release-please-action@v5.0.3'
     '.github/workflows/semantic-pr.yml':
         - 'amannn/action-semantic-pull-request@v6.1.4'
 dependencies:
@@ -42,8 +42,8 @@ dependencies:
         commit: 'sha1-789683517d297d8e6dae7a179e3ab5483a61a739'
         owner_id: 57468012
         repo_id: 220391287
-    'googleapis/release-please-action@v5.0.2':
-        ref: 'v5.0.2'
-        commit: 'sha1-668c1de704f17c706ec89857d41bc761a4835d9a'
+    'googleapis/release-please-action@v5.0.3':
+        ref: 'v5.0.3'
+        commit: 'sha1-551209b7dd10cb61b2fbcdce28aa097d1e689759'
         owner_id: 16785467
         repo_id: 262236530
